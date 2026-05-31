@@ -11,8 +11,11 @@ monitoring, KOL pricing, and public web data workflows.
 - Registry name: `com.unifapi/mcp`
 - Transport: Streamable HTTP
 - Server URL: `https://mcp.unifapi.com`
-- Documentation: `https://docs.unifapi.com/mcp`
-- Website: `https://unifapi.com`
+- MCP setup: [unifapi.com/mcp](https://unifapi.com/mcp)
+- Website: [unifapi.com](https://unifapi.com/)
+- API catalog: [unifapi.com/apis](https://unifapi.com/apis)
+- Skills catalog: [unifapi.com/skills](https://unifapi.com/skills)
+- Documentation: [docs.unifapi.com/mcp](https://docs.unifapi.com/mcp)
 
 ## Quick install
 

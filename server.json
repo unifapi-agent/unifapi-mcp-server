@@ -3,8 +3,8 @@
   "name": "com.unifapi/mcp",
   "title": "UnifAPI",
   "description": "Hosted MCP server for live public-data APIs and Skills for AI agents.",
-  "version": "0.1.1",
-  "websiteUrl": "https://docs.unifapi.com/mcp",
+  "version": "0.1.2",
+  "websiteUrl": "https://unifapi.com/mcp",
   "repository": {
     "url": "https://github.com/unifapi-agent/unifapi-mcp-server",
     "source": "github",
