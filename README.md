@@ -1,5 +1,7 @@
 # UnifAPI MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-unifapi-agent-unifapi-mcp-server-5b7fddf9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-unifapi-agent-unifapi-mcp-server-5b7fddf9)
+
 UnifAPI is a hosted MCP server for AI agents that need live public-data APIs.
 It connects Codex, Claude Code, Cursor, and other Model Context Protocol clients
 to task-focused Skills for creator research, social listening, competitor
